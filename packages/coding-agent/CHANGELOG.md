@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- In Tern, the arrow, Page Up/Down, Home and End keys now scroll the answer in the `/btw` history, and opening or sending a follow-up jumps to its end ([#24211](https://github.com/can1357/oh-my-pi/issues/24211)).
+
 ## [19.8.14] - 2026-12-24
 
 ### Added
